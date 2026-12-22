@@ -1,0 +1,36 @@
+{
+  "name": "handoff",
+  "version": "0.1.0",
+  "description": "Turns a Claude Code session into a one-page handoff note: goal, corrections, changed files, failed commands, test status and open todos. No model calls.",
+  "type": "module",
+  "bin": {
+    "handoff": "bin/handoff.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "handoff",
+    "session",
+    "transcript",
+    "ai-agents",
+    "context",
+    "summary",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/handoff.git"
+  }
+}
